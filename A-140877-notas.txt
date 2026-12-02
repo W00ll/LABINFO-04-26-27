@@ -1,0 +1,11 @@
+NOME: Gonçalo Assunção
+NMEC: 140877
+
+------------------------
+git init
+git remote add https://github.com/W00ll/LABINFO-04-26-27.git
+ls
+git add .
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push origin main
+history
