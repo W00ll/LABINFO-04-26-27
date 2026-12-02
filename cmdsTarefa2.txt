@@ -6,4 +6,4 @@
     6  git push origin main
     7  history
     8  touch cmdsTarefa2.txt
-    9cd  history > cmdsTarefa2.txt
+    9  history > cmdsTarefa2.txt
