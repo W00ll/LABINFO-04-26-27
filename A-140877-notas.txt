@@ -8,4 +8,11 @@ ls
 git add .
 git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
 git push origin main
-history
+history                                                                                                                                                                                                                                                                                                                                                                                                               
+git add .                                                                                                                                                
+git commit -m "3ª tarefa concluída"                                                                                                                      
+git push origin main                                                                                                                                     
+git add .                                                                                                                                                
+git commit -m "4ª tarefa"                                                                                                                                
+git push                                                                                                                                                 
+get history 
