@@ -1,0 +1,9 @@
+    1  git init
+    2  git remote add https://github.com/W00ll/LABINFO-04-26-27.git
+    3  echo README.md
+    4  git add .
+    5  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    6  git push origin main
+    7  history
+    8  touch cmdsTarefa2.txt
+    9cd  history > cmdsTarefa2.txt
